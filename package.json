@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "email:dev": "email dev",
+    "db:push" : "bunx dotenv -e .env -- prisma db push",
     "prisma:generate": "bunx dotenv -e .env -- prisma generate",
     "migrate:dev": "bunx dotenv -e .env -- prisma migrate dev",
     "prisma:studio": "bunx dotenv -e .env -- prisma studio",
